@@ -1,0 +1,266 @@
+.head{
+    display:flex;
+    align-items:center;
+}
+.head>h1{
+    font-family:'Plus Jakarta Sans', sans-serif;
+    font-size:xx-large;
+    word-spacing:5px;
+    position:relative;
+    left:90px;   
+}
+.head>h1>b{
+    color:#590ff8;
+}
+.head>img{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:30px;
+    position:relative;
+    right:140px;
+}
+.head>button{
+    border:none;
+    font-family:'Plus Jakarta Sans', sans-serif;
+    font-weight:bold;
+    border-radius:30px;
+    padding: 10px 20px;
+    position:relative;
+    left:1150px;
+    background-color: #590ff8;
+    color:white;
+}
+.links>nav{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    font-family:'Plus Jakarta Sans', sans-serif;
+    font-size:medium;
+}
+nav>a{
+    text-decoration:none;
+    color:black;
+}
+.page{
+    font-family:'Plus Jakarta Sans', sans-serif;
+    justify-content:center;
+    background:linear-gradient(135deg, #37067c 0%, #590ff8 50%, #a88ef6 100%);
+    width:100vw;
+    height:60vh;
+    margin-top:20px;
+    margin-bottom:10px;
+}
+.deal{
+    text-align:center;
+}
+.deal>h5{
+    font-weight:bolder;
+    color:rgb(221, 200, 249);
+    box-sizing:border-box;
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    padding:10px 65px;
+    position:relative;
+    top:30px;
+    text-transform:uppercase;
+    margin:0;
+}
+.page>h4{
+    font-weight:bolder;
+    font-size:350%;
+    color:white;
+    text-align:center;
+    position:relative;
+    top:40px;
+}
+h5{
+    border:solid white 1px;
+    background:rgba(255, 255, 255, 0.116);
+    border-radius:25px;
+}
+p{
+    color:white;
+    position:relative;
+    top:45px;
+    text-align:center;
+    font-weight:bold;
+}
+.page>button{
+    padding:15px 25px;
+    border-radius:30px;
+    background-color:#E3BD37;
+    font-family:'Plus Jakarta Sans', sans-serif;
+    border:none;
+    font-weight: bolder;
+    color:white;
+    box-shadow:0 5px 0px 0px #bd8eff;
+    position:relative;
+    left:675px;
+    top:70px;
+}
+.top>h5{
+    font-family:'Plus Jakarta Sans', sans-serif;
+    font-weight:bold;
+    font-size:xx-large;
+    text-align:center;
+}
+.top>h5:first-letter{
+    color:#590ff8;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f7f8fa;
+}
+.restaurant-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    padding: 25px 30px;
+}
+.restaurant-card {
+    background-color: white;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 2px solid #e1e6eb;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+.image-box {
+    height: 260px;
+    position: relative;
+}
+
+.image-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.badge {
+    position: absolute;
+    top: 20px;
+    padding: 11px 17px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.discount {
+    left: 15px;
+    background-color:#590FF8;
+}
+
+.delivery {
+    left: 15px;
+    background-color: #08a77c;
+}
+
+.featured {
+    right: 15px;
+    background-color: #f5a400;
+}   
+.card-content {
+    padding: 25px;
+}
+.title-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.title-row h2 {
+    font-size: 23px;
+    color: #172033;
+}
+
+.rating {
+    background-color: #eafaf4;
+    color: #087c59;
+    padding: 9px;
+    border-radius: 12px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+.category {
+    color: #626b7a;
+    font-size: 17px;
+    margin-top: 15px;
+}
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px dashed #ddd;
+    margin-top: 25px;
+    padding-top: 20px;
+    color: #596273;
+    font-weight: bold;
+    gap: 10px;
+}
+
+.card-content button {
+    width: 100%;
+    padding: 16px;
+    margin-top: 25px;
+    border: none;
+    border-radius: 13px;
+    background-color:#e1d3ff;
+    color: #590FF8;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.restaurant-card:nth-child(2) button {
+    background-color: #e1d3ff;
+    color: #590FF8;
+}
+
+.card-content button:hover {
+    background-color:#590FF8;
+    color: white;
+}
+
+@media (max-width: 1000px) {
+
+    .restaurant-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+@media (max-width: 600px) {
+
+    .restaurant-container {
+        grid-template-columns: 1fr;
+        padding: 15px;
+        gap: 25px;
+    }
+
+    .image-box {
+        height: 230px;
+    }
+
+    .title-row h2 {
+        font-size: 19px;
+    }
+
+    .card-content {
+        padding: 20px;
+    }
+
+}
+.category{
+    position:relative;
+    top:15px;
+}
+.restaurant-card:hover{
+    border:2px solid #590FF8;
+}
